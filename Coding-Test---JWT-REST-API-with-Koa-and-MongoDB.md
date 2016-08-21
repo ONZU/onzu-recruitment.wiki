@@ -6,7 +6,7 @@ Implement a REST API Microservice to issue JSON Web Tokens using the node.js fra
 ### User Schema
 
 A user in the MongoDB collection must have the following schema:
-```json
+```
 {
   "_id": ObjectId,
   "username": String,
@@ -19,7 +19,7 @@ A user in the MongoDB collection must have the following schema:
 ```
 
 Example:
-```JSON
+```
 {
   "_id": ObjectId("530c17c1fb8c96752498e120"),
   "username": "foo",
@@ -50,7 +50,7 @@ Validate the credentials by looking up the user in a MongoDB collection and veri
 If the specified credentials could not be verified, return `HTTP 401 Unauthorized`.
 
 If the credentials are valid generate a new JWT using `HS256` with the following claims/payload:
-```json
+```
 {
   "iss": "onzu.com",
   "sub": dbUser.username,
